@@ -1,112 +1,271 @@
 <!doctype html><html lang="en" data-l="en"><head><meta charset="utf-8">
+2
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+3
 <title>Ajit Kumar, Advocate</title>
+4
 <meta name="claude:search" content="Website of Ajit Kumar, Advocate, at Civil Court Bettiah. It has profile, areas of practice, team and contact sections in English and Hindi, with a disclaimer pop-up, in navy and gold.">
+5
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Source+Sans+3:wght@400;600&family=Noto+Serif+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+6
+
+
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+7
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+8
 <style>
+9
 :root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light;--bg:#fff;--alt:#f3f1ec;--ink:#1a2238;--navy:#10213f;--gold:#c9a24b;--link:#1d4080}
+10
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1424;--alt:#141e33;--ink:#ece8dd;--link:#e0bd6a}}
+11
 :root[data-theme="dark"]{color-scheme:dark;--bg:#0d1424;--alt:#141e33;--ink:#ece8dd;--link:#e0bd6a}
+12
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}
+13
 body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 "Source Sans 3","Noto Serif Devanagari",sans-serif}
+14
 html[data-l="en"] body [lang="hi"],html[data-l="hi"] body [lang="en"]{display:none}
+15
 h1,h2,h3{font-family:"Libre Caslon Text","Noto Serif Devanagari",serif;line-height:1.25;margin:0 0 .6rem}h2{font-size:2rem;text-align:center}
+16
 a{color:var(--link);overflow-wrap:anywhere}:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+17
 .w{max-width:64rem;margin:auto;padding:0 1.25rem}
+18
 .top{background:var(--gold);color:#10213f;font-size:.9rem;text-align:center;padding:.3rem}.top a{color:#10213f;margin:0 .6rem}
+19
 header{position:sticky;top:env(safe-area-inset-top,0);z-index:5;background:var(--navy);color:#fff}
+20
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0);background:var(--navy);z-index:9}
+21
 .bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.4rem;padding:.6rem 1.25rem}
+22
 .logo{font:700 1.2rem "Libre Caslon Text",serif;color:var(--gold)}
+23
 nav{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}nav a{color:#fff;text-decoration:none}
+24
 button,.btn{font:inherit;font-weight:600;display:inline-block;background:var(--gold);color:#10213f;border:2px solid var(--gold);padding:.45rem 1.3rem;text-decoration:none;cursor:pointer}
+25
 .line{background:none;color:var(--link)}
+26
 .hero{background:linear-gradient(110deg,#0a1730,#10213f,#2c4a86,#10213f);background-size:300% 100%;animation:flow 14s ease infinite alternate;color:#fff;text-align:center;padding:6rem 1.25rem;scroll-margin-top:5rem}
+27
 .hero h1{font-size:clamp(2.4rem,8vw,4.5rem);animation:rise 1s both}.hero p{font-size:1.25rem;animation:rise 1s .3s both}.hero .line{color:#fff}
+28
 @keyframes flow{to{background-position:100% 0}}@keyframes rise{from{opacity:0;transform:translateY(2rem)}}
+29
 section{padding:3.5rem 0}.alt{background:var(--alt)}
+30
 .two{display:grid;grid-template-columns:auto 1fr;gap:2.5rem;align-items:center}
+31
 @media(max-width:40rem){.two{grid-template-columns:1fr}}
+32
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.25rem;padding:0;list-style:none}
+33
 .card{background:var(--bg);border-top:4px solid var(--gold);box-shadow:0 6px 18px #0002;padding:1.5rem 1rem;text-align:center;transition:transform .3s}.card:hover{transform:translateY(-8px)}
+34
 .ico{font-size:2.5rem;color:var(--gold)}
+35
 .photo{width:7rem;height:7rem;margin:0 auto 1rem;border-radius:50%;border:4px solid var(--gold);display:grid;place-items:center;font:700 2rem "Libre Caslon Text",serif;background:var(--navy);color:var(--gold)}
+36
 .big{width:15rem;height:15rem;font-size:4rem}
+37
 ol.grid{counter-reset:s}ol .card::before{counter-increment:s;content:counter(s);display:block;font:700 2.2rem serif;color:var(--gold)}
+38
 #contact{text-align:center}
+39
 footer{background:var(--navy);color:#dfe3ec;padding:2rem 0;font-size:.95rem;text-align:center}
+40
 dialog{max-width:32rem;border:3px solid var(--gold);background:var(--bg);color:var(--ink);padding:1.5rem}dialog::backdrop{background:#0a1730e6}
+41
 .art{display:block;width:5rem;height:4.2rem;margin:0 auto .8rem;color:var(--gold)}.swing{width:11rem;height:9rem;animation:float 4s ease-in-out infinite}
+42
 @keyframes float{50%{transform:translateY(-.8rem)}}
+43
 .tile{background:linear-gradient(#2c4a86,#0a1730);padding:1.5rem 2rem;text-align:center;border:3px solid var(--gold)}.tile .art{width:13rem;height:11rem}
+44
 details{border-left:4px solid var(--gold);background:var(--alt);padding:.8rem 1rem;margin:.75rem 0}summary{cursor:pointer;font-weight:600}
+45
 .gav{color:var(--gold)}
+46
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+47
 .pc{padding:0 0 1rem}.pc h3,.pc p{padding:0 1rem}.ph{position:relative;aspect-ratio:3/2;display:grid;place-items:center;background:var(--navy);color:var(--gold);margin-bottom:1rem;overflow:hidden}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+48
 .ph i{font-size:4rem}.ph{background:linear-gradient(135deg,#2c4a86,#0a1730)}.pc[hidden]{display:none}
+49
 .btn:hover,.btn:active{background:#dfbd69;border-color:#dfbd69;color:#10213f}.hero .line:hover{color:#10213f}
+50
 .f{background:none;color:var(--link)}.f.on{background:var(--gold);color:#10213f}
+51
 .pop{animation:rise .6s both}nav a.on{color:var(--gold)}
+52
 #up{position:fixed;right:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:6}
+53
 #bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;background:var(--gold);z-index:10;width:0}
+54
 .hero{position:relative;min-height:34rem;display:grid;place-items:center;background:#10213f;animation:none;overflow:hidden}
+55
 .sl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1s}.sl.on{opacity:1}
+56
 .hero::after{content:"";position:absolute;inset:0;background:#0008}.hc{position:relative;z-index:1}
+57
 .dot{width:.9rem;height:.9rem;border-radius:50%;border:0;padding:0;margin:0 .35rem;background:#fff6}.dot.on{background:#fff}.dot:hover{background:#fff}
+58
 .two{grid-template-columns:1fr 1fr}@media(max-width:40rem){.two{grid-template-columns:1fr}}
+59
 .pf img{width:100%;aspect-ratio:8/9;object-fit:cover;border-radius:1.25rem}
+60
 .fl{position:fixed;left:.6rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));z-index:6;display:grid;gap:.5rem}.fl a{width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:1.3rem}
+61
 .card{color:var(--ink)}.card h3{color:var(--link)}.card p{color:var(--ink)}
+62
 .st{color:#f5a800;font-size:1.3rem;letter-spacing:.1em}
+63
+[hidden]{display:none!important}
+64
+.w{max-width:74rem}section{padding:clamp(2.5rem,6vw,4.5rem) 0}h2{font-size:clamp(1.55rem,3.5vw,2.25rem);text-wrap:balance}
+65
+.hero{min-height:clamp(26rem,calc(100svh - 7rem),44rem);padding:3rem 1.25rem}.hero::after{background:#07102099}
+66
+.hero h1,.hero p{color:#fff;text-shadow:0 2px 10px #000a}.hero h1{text-wrap:balance}
+67
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1.25rem}
+68
+.grid>.card{flex:0 1 calc(25% - .95rem);border-radius:.75rem;overflow:hidden}
+69
+@media(max-width:68rem){.grid>.card{flex-basis:calc(33.33% - .85rem)}}
+70
+@media(max-width:52rem){.grid>.card{flex-basis:calc(50% - .65rem)}}
+71
+@media(max-width:36rem){.grid>.card{flex-basis:100%}}
+72
+.card h3{font-size:1.3rem}.ph{aspect-ratio:16/9}
+73
+.pf img{max-width:26rem;max-height:75svh;display:block;margin:auto}
+74
+.mt{display:none}
+75
+@media(max-width:48rem){
+76
+.mt{display:block;padding:.2rem .8rem}
+77
+.bar nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0}.bar nav.open{display:flex}
+78
+.bar nav a{padding:.6rem 0;border-bottom:1px solid #fff2}.bar nav button{margin-top:.7rem}
+79
+.fl{left:0;right:0;bottom:0;grid-template-columns:repeat(3,1fr);gap:0;padding-bottom:env(safe-area-inset-bottom,0px);background:var(--navy)}
+80
+.fl a{width:100%;border-radius:0}
+81
+body{padding-bottom:3rem}#up{bottom:calc(4rem + env(safe-area-inset-bottom,0px))}}
+82
 </style></head><body>
+83
 <div class="top"><a href="tel:+919835092894">+91 98350 92894</a><a href="mailto:ajitkumarkumar30@gmail.com">ajitkumarkumar30@gmail.com</a></div>
-<header><div class="w bar"><div class="logo"><span lang="en">Ajit Kumar, Advocate</span><span lang="hi">अजीत कुमार, अधिवक्ता</span></div><nav><a href="#home"><span lang="en">Home</span><span lang="hi">होम</span></a><a href="#about"><span lang="en">About</span><span lang="hi">परिचय</span></a><a href="#practice"><span lang="en">Practice</span><span lang="hi">वकालत</span></a><a href="#team"><span lang="en">Team</span><span lang="hi">टीम</span></a><a href="#contact"><span lang="en">Contact</span><span lang="hi">संपर्क</span></a><button type="button" class="lang"><span lang="en">हिन्दी</span><span lang="hi">English</span></button></nav></div></header>
+84
+<header><div class="w bar"><div class="logo"><span lang="en">Ajit Kumar, Advocate</span><span lang="hi">अजीत कुमार, अधिवक्ता</span></div><button type="button" class="mt btn" aria-expanded="false" aria-label="Menu">☰</button><nav><a href="#home"><span lang="en">Home</span><span lang="hi">होम</span></a><a href="#about"><span lang="en">About</span><span lang="hi">परिचय</span></a><a href="#practice"><span lang="en">Practice</span><span lang="hi">वकालत</span></a><a href="#team"><span lang="en">Team</span><span lang="hi">टीम</span></a><a href="#contact"><span lang="en">Contact</span><span lang="hi">संपर्क</span></a><button type="button" class="lang"><span lang="en">हिन्दी</span><span lang="hi">English</span></button></nav></div></header>
+85
 <div class="hero" id="home"><div class="sl on" style="background-image:url(images/slide1.jpg)"></div><div class="sl" style="background-image:url(images/slide2.jpg)"></div><div class="sl" style="background-image:url(images/slide3.jpg)"></div><div class="hc"><p><span lang="en">Office of</span><span lang="hi">कार्यालय</span></p><h1><span lang="en">Ajit Kumar, Advocate</span><span lang="hi">अजीत कुमार, अधिवक्ता</span></h1><p><span lang="en">Civil Court, Bettiah, West Champaran</span><span lang="hi">व्यवहार न्यायालय, बेतिया, पश्चिम चम्पारण</span></p><a class="btn rounded-pill" href="#practice"><span lang="en">View practice areas</span><span lang="hi">वकालत के क्षेत्र देखें</span> <i class="bi bi-chevron-right"></i></a><div class="mt-4"><button type="button" class="dot on" aria-label="Slide 1"></button><button type="button" class="dot" aria-label="Slide 2"></button><button type="button" class="dot" aria-label="Slide 3"></button></div></div></div>
+86
 <div class="alt text-center py-5 px-3"><h2 class="w"><span lang="en">Consultation on family, civil, criminal and revenue matters, with your details kept confidential</span><span lang="hi">पारिवारिक, दीवानी, फ़ौजदारी और राजस्व मामलों में परामर्श, आपकी जानकारी गोपनीय रखी जाती है</span></h2></div>
+87
 <main><section id="about" class=""><div class="w"><h2><span lang="en">About</span><span lang="hi">परिचय</span></h2><div class="two"><div class="pf"><img src="images/ajit-kumar.jpg" alt="Ajit Kumar, Advocate"></div><div><p><span lang="en">Ajit Kumar is an advocate practising at the Civil Court, Bettiah, West Champaran. He handles civil, criminal and revenue matters.</span><span lang="hi">अजीत कुमार व्यवहार न्यायालय, बेतिया, पश्चिम चम्पारण में अधिवक्ता हैं। वे दीवानी, फ़ौजदारी और राजस्व मामले देखते हैं।</span></p><h3 class="mt-3"><span lang="en">How we can help</span><span lang="hi">हम कैसे मदद कर सकते हैं</span></h3><ul><li><span lang="en">Civil, criminal and revenue matters</span><span lang="hi">दीवानी, फ़ौजदारी और राजस्व मामले</span></li><li><span lang="en">Family and matrimonial disputes</span><span lang="hi">पारिवारिक और वैवाहिक विवाद</span></li><li><span lang="en">Consultation by appointment</span><span lang="hi">मुलाक़ात तय कर परामर्श</span></li></ul><details><summary><span lang="en">Read more: qualifications</span><span lang="hi">और पढ़ें: योग्यता</span></summary><ul><li><span lang="en">Enrolment No. BR/874/2021, Bihar State Bar Council</span><span lang="hi">नामांकन सं. BR/874/2021, बिहार राज्य बार काउंसिल</span></li><li><span lang="en">LL.B., R.P.M. Law College, Muzaffarpur</span><span lang="hi">एल.एल.बी., आर.पी.एम. लॉ कॉलेज, मुज़फ़्फ़रपुर</span></li><li><span lang="en">B.Com., B.R.A. University</span><span lang="hi">बी.कॉम., बी.आर.ए. विश्वविद्यालय</span></li><li><span lang="en">Member, District Bar Association, Bettiah</span><span lang="hi">सदस्य, जिला अधिवक्ता संघ, बेतिया</span></li></ul></details></div></div></div></section><section id="practice" class="alt"><div class="w"><h2><span lang="en">Areas of practice</span><span lang="hi">वकालत के क्षेत्र</span></h2><div class="d-flex flex-wrap justify-content-center gap-2 mb-3"><button type="button" class="btn btn-sm f on" data-f="all" aria-pressed="true"><span lang="en">All</span><span lang="hi">सभी</span></button><button type="button" class="btn btn-sm f" data-f="family" aria-pressed="false"><span lang="en">Family</span><span lang="hi">पारिवारिक</span></button><button type="button" class="btn btn-sm f" data-f="criminal" aria-pressed="false"><span lang="en">Criminal</span><span lang="hi">फ़ौजदारी</span></button><button type="button" class="btn btn-sm f" data-f="civil" aria-pressed="false"><span lang="en">Civil and land</span><span lang="hi">दीवानी व भूमि</span></button><button type="button" class="btn btn-sm f" data-f="business" aria-pressed="false"><span lang="en">Business and consumer</span><span lang="hi">व्यवसाय व उपभोक्ता</span></button></div><input id="q" type="search" class="form-control mx-auto mb-4" style="max-width:24rem" placeholder="Search / खोजें" aria-label="Search practice areas"><p id="none" class="text-center" hidden><span lang="en">No matching area. Clear the search or choose All.</span><span lang="hi">कोई क्षेत्र नहीं मिला। खोज मिटाएँ या सभी चुनें।</span></p><div class="grid">
+88
 <article class="card pc" data-g="family"><div class="ph"><i class="bi bi-file-earmark-break" aria-hidden="true"></i><img src="images/divorce.jpg" alt="Divorce" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Divorce</span><span lang="hi">तलाक़</span></h3><p><span lang="en">Ending a marriage through court, by mutual consent or on contested grounds, including maintenance.</span><span lang="hi">आपसी सहमति या विवादित आधार पर अदालत से विवाह-विच्छेद, भरण-पोषण सहित।</span></p></article>
+89
 <article class="card pc" data-g="family"><div class="ph"><i class="bi bi-shield-check" aria-hidden="true"></i><img src="images/domestic-violence.jpg" alt="Domestic violence" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Domestic violence</span><span lang="hi">घरेलू हिंसा</span></h3><p><span lang="en">Protection, residence and monetary relief for women under the Domestic Violence Act, 2005.</span><span lang="hi">घरेलू हिंसा अधिनियम, 2005 के तहत महिलाओं के लिए संरक्षण, निवास और आर्थिक राहत।</span></p></article>
+90
 <article class="card pc" data-g="family"><div class="ph"><i class="bi bi-people" aria-hidden="true"></i><img src="images/child-custody.jpg" alt="Child custody" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Child custody</span><span lang="hi">बच्चे की अभिरक्षा</span></h3><p><span lang="en">Custody, guardianship and visiting rights. The court puts the child’s welfare first.</span><span lang="hi">अभिरक्षा, संरक्षकता और मिलने का अधिकार। अदालत बच्चे के हित को सर्वोपरि रखती है।</span></p></article>
+91
 <article class="card pc" data-g="family"><div class="ph"><i class="bi bi-house-heart" aria-hidden="true"></i><img src="images/family-disputes.jpg" alt="Family disputes" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Family disputes</span><span lang="hi">पारिवारिक विवाद</span></h3><p><span lang="en">Maintenance, partition, succession and settlement between family members.</span><span lang="hi">भरण-पोषण, बँटवारा, उत्तराधिकार और परिवार के बीच समझौता।</span></p></article>
+92
 <article class="card pc" data-g="criminal"><div class="ph"><i class="bi bi-unlock" aria-hidden="true"></i><img src="images/bail.jpg" alt="Bail" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Bail</span><span lang="hi">ज़मानत</span></h3><p><span lang="en">Regular, anticipatory and interim bail to seek release or protection from arrest.</span><span lang="hi">रिहाई या गिरफ़्तारी से बचाव के लिए नियमित, अग्रिम और अंतरिम ज़मानत।</span></p></article>
+93
 <article class="card pc" data-g="criminal"><div class="ph"><i class="bi bi-bank" aria-hidden="true"></i><img src="images/cheque-bounce.jpg" alt="Cheque bounce" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Cheque bounce</span><span lang="hi">चेक बाउंस</span></h3><p><span lang="en">Cases under section 138, Negotiable Instruments Act. A written notice is due within 30 days of the bank’s return memo.</span><span lang="hi">परक्राम्य लिखत अधिनियम की धारा 138 के मामले। बैंक के रिटर्न मेमो के 30 दिन के भीतर लिखित नोटिस ज़रूरी है।</span></p></article>
+94
 <article class="card pc" data-g="civil"><div class="ph"><i class="bi bi-file-earmark-text" aria-hidden="true"></i><img src="images/civil-suits.jpg" alt="Civil suits" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Civil suits</span><span lang="hi">दीवानी वाद</span></h3><p><span lang="en">Money recovery, injunctions, contracts, declaration and possession suits.</span><span lang="hi">धन वसूली, निषेधाज्ञा, अनुबंध, घोषणा और कब्ज़े के वाद।</span></p></article>
+95
 <article class="card pc" data-g="criminal"><div class="ph"><i class="bi bi-shield-shaded" aria-hidden="true"></i><img src="images/criminal-defence.jpg" alt="Criminal defence" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Criminal defence</span><span lang="hi">आपराधिक बचाव</span></h3><p><span lang="en">Representing an accused person from police inquiry through trial and appeal.</span><span lang="hi">पुलिस पूछताछ से विचारण और अपील तक अभियुक्त का पक्ष रखना।</span></p></article>
+96
 <article class="card pc" data-g="civil"><div class="ph"><i class="bi bi-buildings" aria-hidden="true"></i><img src="images/property-rera.jpg" alt="Property and RERA" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Property and RERA</span><span lang="hi">संपत्ति और रेरा</span></h3><p><span lang="en">Title and possession disputes, and complaints against builders under RERA, 2016.</span><span lang="hi">स्वामित्व और कब्ज़े के विवाद, तथा रेरा, 2016 के तहत बिल्डर के विरुद्ध शिकायत।</span></p></article>
+97
 <article class="card pc" data-g="business"><div class="ph"><i class="bi bi-briefcase" aria-hidden="true"></i><img src="images/corporate.jpg" alt="Corporate" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Corporate</span><span lang="hi">कॉरपोरेट</span></h3><p><span lang="en">Business registration, agreements, legal notices and compliance advice.</span><span lang="hi">व्यवसाय पंजीकरण, अनुबंध, कानूनी नोटिस और अनुपालन सलाह।</span></p></article>
+98
 <article class="card pc" data-g="business"><div class="ph"><i class="bi bi-bag-check" aria-hidden="true"></i><img src="images/consumer.jpg" alt="Consumer disputes" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Consumer disputes</span><span lang="hi">उपभोक्ता विवाद</span></h3><p><span lang="en">Complaints about defective goods or poor service before the Consumer Commission.</span><span lang="hi">ख़राब सामान या सेवा में कमी की शिकायत उपभोक्ता आयोग के समक्ष।</span></p></article>
+99
 <article class="card pc" data-g="business"><div class="ph"><i class="bi bi-laptop" aria-hidden="true"></i><img src="images/cyber-law.jpg" alt="Cyber law" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Cyber law</span><span lang="hi">साइबर कानून</span></h3><p><span lang="en">Online fraud, hacking, identity misuse and harassment. Report money fraud quickly on 1930.</span><span lang="hi">ऑनलाइन धोखाधड़ी, हैकिंग, पहचान का दुरुपयोग और उत्पीड़न। पैसे की ठगी की सूचना तुरंत 1930 पर दें।</span></p></article>
+100
 <article class="card pc" data-g="civil"><div class="ph"><i class="bi bi-map" aria-hidden="true"></i><img src="images/revenue.jpg" alt="Revenue" loading="lazy" onerror="this.remove()"></div><h3><span lang="en">Revenue</span><span lang="hi">राजस्व</span></h3><p><span lang="en">Mutation, land records, measurement disputes, land revenue and related appeals.</span><span lang="hi">दाखिल-खारिज, भूमि अभिलेख, मापी विवाद, लगान और संबंधित अपील।</span></p></article>
-</div></div></section><section id="steps" class=""><div class="w"><h2><span lang="en">How a consultation proceeds</span><span lang="hi">परामर्श की प्रक्रिया</span></h2><ol class="grid"><li class="card"><h3><span lang="en">Appointment</span><span lang="hi">मुलाक़ात</span></h3><p><span lang="en">Fix a time by phone.</span><span lang="hi">फ़ोन से समय तय करें।</span></p></li><li class="card"><h3><span lang="en">Papers</span><span lang="hi">कागज़ात</span></h3><p><span lang="en">Bring notices, orders and related documents.</span><span lang="hi">नोटिस, आदेश और संबंधित दस्तावेज़ लाएँ।</span></p></li><li class="card"><h3><span lang="en">Discussion</span><span lang="hi">चर्चा</span></h3><p><span lang="en">The facts and legal position are discussed.</span><span lang="hi">तथ्यों और कानूनी स्थिति पर चर्चा।</span></p></li><li class="card"><h3><span lang="en">Proceedings</span><span lang="hi">कार्यवाही</span></h3><p><span lang="en">Filing and court dates follow as needed.</span><span lang="hi">आवश्यकता अनुसार दाखिला और तारीख़।</span></p></li></ol></div></section><section id="faq" class=""><div class="w"><h2><span lang="en">Legal information</span><span lang="hi">कानूनी जानकारी</span></h2><details><summary><span lang="en">What should I bring to a first meeting?</span><span lang="hi">पहली मुलाक़ात में क्या लाएँ?</span></summary><p><span lang="en">Identity proof, any notice, FIR or court order, and documents about the matter.</span><span lang="hi">पहचान पत्र, कोई नोटिस, प्राथमिकी या आदेश, और मामले के दस्तावेज़।</span></p></details><details><summary><span lang="en">What is mutation of land?</span><span lang="hi">दाखिल-खारिज क्या है?</span></summary><p><span lang="en">It is the updating of revenue records after ownership changes. It does not by itself prove title.</span><span lang="hi">स्वामित्व बदलने पर राजस्व अभिलेख में सुधार। इससे अकेले स्वामित्व सिद्ध नहीं होता।</span></p></details><details><summary><span lang="en">What is bail?</span><span lang="hi">ज़मानत क्या है?</span></summary><p><span lang="en">It is the release of an accused person on conditions while the case continues.</span><span lang="hi">मामला चलने के दौरान शर्तों पर अभियुक्त की रिहाई।</span></p></details></div></section><section id="team" class="alt"><div class="w"><h2><span lang="en">Our team</span><span lang="hi">हमारी टीम</span></h2><div class="grid"><article class="card"><div class="photo">HT</div><h3><span lang="en">Sri Hridya Nand Tiwari</span><span lang="hi">श्री हृदय नंद तिवारी</span></h3><p><span lang="en">Senior and guide, Advocate<br>Reg. No. 2991/2003</span><span lang="hi">वरिष्ठ एवं मार्गदर्शक, अधिवक्ता<br>पंजीकरण सं. 2991/2003</span></p></article><article class="card"><div class="photo">AK</div><h3><span lang="en">Sri Ajit Kumar</span><span lang="hi">श्री अजीत कुमार</span></h3><p><span lang="en">Advocate</span><span lang="hi">अधिवक्ता</span></p></article><article class="card"><div class="photo">RK</div><h3><span lang="en">Ramesh Kumar (sample name)</span><span lang="hi">रमेश कुमार (नमूना नाम)</span></h3><p><span lang="en">Advocate clerk</span><span lang="hi">अधिवक्ता लिपिक</span></p></article><article class="card"><div class="photo">SP</div><h3><span lang="en">Suresh Prasad (sample name)</span><span lang="hi">सुरेश प्रसाद (नमूना नाम)</span></h3><p><span lang="en">Advocate clerk</span><span lang="hi">अधिवक्ता लिपिक</span></p></article></div></div></section><section id="contact" class=""><div class="w"><h2><span lang="en">Contact</span><span lang="hi">संपर्क</span></h2><p><span lang="en">New Shed, Civil Court, Bettiah, West Champaran, Bihar 845438</span><span lang="hi">न्यू शेड, व्यवहार न्यायालय, बेतिया, पश्चिम चम्पारण, बिहार 845438</span></p><p><a href="tel:+919835092894">+91 98350 92894</a><br><a href="mailto:ajitkumarkumar30@gmail.com">ajitkumarkumar30@gmail.com</a></p><p><a class="btn" href="tel:+919835092894"><span lang="en">Call</span><span lang="hi">फ़ोन करें</span></a> <a class="btn line" href="https://wa.me/919835092894" target="_blank" rel="noopener">WhatsApp</a></p><p><a href="https://www.google.com/maps/search/?api=1&query=Civil+Court+Bettiah" target="_blank" rel="noopener"><span lang="en">Open the court on Google Maps</span><span lang="hi">गूगल मैप पर न्यायालय देखें</span></a></p></div></section></main>
+101
+</div></div></section><section id="steps" class=""><div class="w"><h2><span lang="en">How a consultation proceeds</span><span lang="hi">परामर्श की प्रक्रिया</span></h2><ol class="grid"><li class="card"><h3><span lang="en">Appointment</span><span lang="hi">मुलाक़ात</span></h3><p><span lang="en">Fix a time by phone.</span><span lang="hi">फ़ोन से समय तय करें।</span></p></li><li class="card"><h3><span lang="en">Papers</span><span lang="hi">कागज़ात</span></h3><p><span lang="en">Bring notices, orders and related documents.</span><span lang="hi">नोटिस, आदेश और संबंधित दस्तावेज़ लाएँ।</span></p></li><li class="card"><h3><span lang="en">Discussion</span><span lang="hi">चर्चा</span></h3><p><span lang="en">The facts and legal position are discussed.</span><span lang="hi">तथ्यों और कानूनी स्थिति पर चर्चा।</span></p></li><li class="card"><h3><span lang="en">Proceedings</span><span lang="hi">कार्यवाही</span></h3><p><span lang="en">Filing and court dates follow as needed.</span><span lang="hi">आवश्यकता अनुसार दाखिला और तारीख़।</span></p></li></ol></div></section><section id="faq" class=""><div class="w"><h2><span lang="en">Legal information</span><span lang="hi">कानूनी जानकारी</span></h2><details><summary><span lang="en">What should I bring to a first meeting?</span><span lang="hi">पहली मुलाक़ात में क्या लाएँ?</span></summary><p><span lang="en">Identity proof, any notice, FIR or court order, and documents about the matter.</span><span lang="hi">पहचान पत्र, कोई नोटिस, प्राथमिकी या आदेश, और मामले के दस्तावेज़।</span></p></details><details><summary><span lang="en">What is mutation of land?</span><span lang="hi">दाखिल-खारिज क्या है?</span></summary><p><span lang="en">It is the updating of revenue records after ownership changes. It does not by itself prove title.</span><span lang="hi">स्वामित्व बदलने पर राजस्व अभिलेख में सुधार। इससे अकेले स्वामित्व सिद्ध नहीं होता।</span></p></details><details><summary><span lang="en">What is bail?</span><span lang="hi">ज़मानत क्या है?</span></summary><p><span lang="en">It is the release of an accused person on conditions while the case continues.</span><span lang="hi">मामला चलने के दौरान शर्तों पर अभियुक्त की रिहाई।</span></p></details></div></section><section id="team" class="alt"><div class="w"><h2><span lang="en">Our team</span><span lang="hi">हमारी टीम</span></h2><div class="grid"><article class="card"><div class="photo">HT</div><h3><span lang="en">Sri Hridya Nand Tiwari</span><span lang="hi">श्री हृदय नंद तिवारी</span></h3><p><span lang="en">Senior and guide, Advocate<br>Reg. No. 2991/2003</span><span lang="hi">वरिष्ठ एवं मार्गदर्शक, अधिवक्ता<br>पंजीकरण सं. 2991/2003</span></p></article><article class="card"><div class="photo">AK</div><h3><span lang="en">Sri Ajit Kumar</span><span lang="hi">श्री अजीत कुमार</span></h3><p><span lang="en">Advocate</span><span lang="hi">अधिवक्ता</span></p></article></div></div></section><section id="contact" class=""><div class="w"><h2><span lang="en">Contact</span><span lang="hi">संपर्क</span></h2><p><span lang="en">New Shed, Civil Court, Bettiah, West Champaran, Bihar 845438</span><span lang="hi">न्यू शेड, व्यवहार न्यायालय, बेतिया, पश्चिम चम्पारण, बिहार 845438</span></p><p><a href="tel:+919835092894">+91 98350 92894</a><br><a href="mailto:ajitkumarkumar30@gmail.com">ajitkumarkumar30@gmail.com</a></p><p><a class="btn" href="tel:+919835092894"><span lang="en">Call</span><span lang="hi">फ़ोन करें</span></a> <a class="btn line" href="https://wa.me/919835092894" target="_blank" rel="noopener">WhatsApp</a></p><p><a href="https://www.google.com/maps/search/?api=1&query=Civil+Court+Bettiah" target="_blank" rel="noopener"><span lang="en">Open the court on Google Maps</span><span lang="hi">गूगल मैप पर न्यायालय देखें</span></a></p></div></section></main>
+102
 <footer><div class="w"><svg class="art" viewBox="0 0 120 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M38 30l24-22 22 24-24 22zM60 44l40 40M14 90h54M22 78h38v12H22z"/></svg><p><span lang="en">New Shed, Civil Court, Bettiah, West Champaran, Bihar 845438</span><span lang="hi">न्यू शेड, व्यवहार न्यायालय, बेतिया, पश्चिम चम्पारण, बिहार 845438</span></p><p><span lang="en">This website is for information only. The Bar Council of India does not permit advocates to advertise or solicit work. By continuing, you confirm that you are seeking this information of your own accord. It is not legal advice and creates no advocate and client relationship.</span><span lang="hi">यह वेबसाइट केवल जानकारी के लिए है। बार काउंसिल ऑफ़ इंडिया अधिवक्ताओं को विज्ञापन या काम माँगने की अनुमति नहीं देती। आगे बढ़कर आप पुष्टि करते हैं कि आप अपनी इच्छा से जानकारी ले रहे हैं। यह कानूनी सलाह नहीं है और इससे अधिवक्ता-मुवक्किल संबंध नहीं बनता।</span></p></div></footer>
+103
 <dialog id="d"><h3><span lang="en">Disclaimer</span><span lang="hi">अस्वीकरण</span></h3><p><span lang="en">This website is for information only. The Bar Council of India does not permit advocates to advertise or solicit work. By continuing, you confirm that you are seeking this information of your own accord. It is not legal advice and creates no advocate and client relationship.</span><span lang="hi">यह वेबसाइट केवल जानकारी के लिए है। बार काउंसिल ऑफ़ इंडिया अधिवक्ताओं को विज्ञापन या काम माँगने की अनुमति नहीं देती। आगे बढ़कर आप पुष्टि करते हैं कि आप अपनी इच्छा से जानकारी ले रहे हैं। यह कानूनी सलाह नहीं है और इससे अधिवक्ता-मुवक्किल संबंध नहीं बनता।</span></p><button type="button" id="ok"><span lang="en">I agree</span><span lang="hi">मैं सहमत हूँ</span></button> <button type="button" class="lang line"><span lang="en">हिन्दी</span><span lang="hi">English</span></button></dialog>
+104
 <script>
+105
 var r=document.documentElement,d=document.getElementById('d');
+106
 document.querySelectorAll('.lang').forEach(function(b){b.onclick=function(){r.dataset.l=r.lang=r.dataset.l==='en'?'hi':'en'}});
+107
 if(d.showModal){d.showModal();d.addEventListener('cancel',function(e){e.preventDefault()});document.getElementById('ok').onclick=function(){d.close()}}
+108
 </script><div id="bar"></div><button type="button" id="up" class="btn" aria-label="Back to top" hidden><i class="bi bi-arrow-up"></i></button>
+109
 <script>
+110
 (function(){
+111
 var cards=[].slice.call(document.querySelectorAll('.pc')),q=document.getElementById('q'),g='all';
+112
 function show(){var n=0,t=q.value.trim().toLowerCase();cards.forEach(function(c){var ok=(g==='all'||c.dataset.g===g)&&c.textContent.toLowerCase().indexOf(t)>-1;c.hidden=!ok;if(ok)n++});document.getElementById('none').hidden=n>0}
+113
 document.querySelectorAll('.f').forEach(function(b){b.onclick=function(){g=b.dataset.f;document.querySelectorAll('.f').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});show()}});
+114
 q.oninput=show;
+115
 var up=document.getElementById('up'),bar=document.getElementById('bar'),links=document.querySelectorAll('nav a');
+116
 up.onclick=function(){scrollTo({top:0})};
+117
 function scroll(){var h=document.documentElement,id='home';bar.style.width=100*scrollY/((h.scrollHeight-innerHeight)||1)+'%';up.hidden=scrollY<500;
+118
 document.querySelectorAll('#about,#practice,#team,#contact').forEach(function(x){if(x.getBoundingClientRect().top<150)id=x.id});
+119
 links.forEach(function(a){a.classList.toggle('on',a.hash==='#'+id)})}
+120
 addEventListener('scroll',scroll,{passive:true});scroll();
+121
 if('IntersectionObserver'in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('pop');o.unobserve(e.target);e.target.addEventListener('animationend',function(){e.target.classList.remove('pop')},{once:true})}})});document.querySelectorAll('h2,.card').forEach(function(x){o.observe(x)})}
+122
 })();
+123
 </script>
+124
 <div class="fl"><a href="mailto:ajitkumarkumar30@gmail.com" aria-label="Email" style="background:#c62828"><i class="bi bi-envelope-fill"></i></a><a href="tel:+919835092894" aria-label="Call" style="background:#2f55c8"><i class="bi bi-telephone-fill"></i></a><a href="https://wa.me/919835092894" aria-label="WhatsApp" style="background:#128c4a"><i class="bi bi-whatsapp"></i></a></div>
+125
 <script>
+126
 (function(){var sl=document.querySelectorAll('.sl'),dt=document.querySelectorAll('.dot'),n=0,timer;
+127
 function go(i){n=(i+sl.length)%sl.length;sl.forEach(function(x,k){x.classList.toggle('on',k===n)});dt.forEach(function(x,k){x.classList.toggle('on',k===n)})}
+128
 function play(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion:reduce)').matches)timer=setInterval(function(){go(n+1)},5000)}
+129
 dt.forEach(function(d,k){d.onclick=function(){go(k);play()}});play()})();
+130
 </script>
+131
+<script>(function(){var m=document.querySelector('.mt'),n=document.querySelector('.bar nav');
+132
+function set(o){n.classList.toggle('open',o);m.setAttribute('aria-expanded',o)}
+133
+m.onclick=function(){set(!n.classList.contains('open'))};
+134
+n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){set(false)})})})();</script>
+135
 </body></html>
